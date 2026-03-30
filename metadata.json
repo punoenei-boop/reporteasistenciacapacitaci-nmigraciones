@@ -1,0 +1,5 @@
+{
+  "name": "Smart Data Dashboard",
+  "description": "Upload Excel or CSV files to instantly generate interactive dashboards and data visualizations.",
+  "requestFramePermissions": []
+}
